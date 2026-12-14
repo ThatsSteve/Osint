@@ -291,6 +291,17 @@ const OSINT_DATA = {
       rating: 5
     },
 
+    {
+      id: "usersearch",
+      name: "UserSearch",
+      category: "username",
+      url: "https://usersearch.com/",
+      access: ["freemium", "web"],
+      description: "Ricerca di nomi utente, indirizzi email e numeri di telefono attraverso fonti pubbliche e dati premium integrati in una piattaforma.",
+      usageTip: "Alcune ricerche di nomi utente non richiedono un account. Per l'accesso completo serve un account e i dati premium sono a pagamento.",
+      source: "UserSearch (sito ufficiale)"
+    },
+
     // --- EMAIL INTELLIGENCE ---
     {
       id: "epieos",
